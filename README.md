@@ -36,3 +36,16 @@ python3 -m unittest -v
 ```
 
 The [suite](test_agent.py) identifies each of 32 five-bit candidates within five probes and checks duplicate signatures, invalid inputs, budget limits and CLI behavior. The project uses only the standard library. The CLI accepts one JSON request up to 64 KiB and returns invalid-input errors as JSON on standard error with exit code 2.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["ProbePilot"]
+    root --> n0["agent.py: Agent implementation"]
+    root --> n1["example.json: Structured JSON data / confi"]
+    root --> n2["test_agent.py: Automated test module"]
+    root --> tests["Tests & Verification"]
+```
